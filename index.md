@@ -38,6 +38,14 @@
 3. **Hanfu Wang**, Weidong Chen, and Jingchuan Wang, “Heterogeneous Multi-Agent Routing Strategy for Robot-and-Picker-to-Good Order Fulillment System,” in *Proceedings of the 15th International Conference on Intelligent Autonomous Systems (IAS-15)*, Dec. 2017, pp. 2037–2041. [doi:10.1007/978-3-030-01370-7_19](https://link.springer.com/chapter/10.1007/978-3-030-01370-7_19)
 4. Yuan Lu, Yin Hu, Rensong Liu, **Hanfu Wang**, Hajime Asama, Feng Duan, “The design of simulation vehicle system controlled by multichannel EEG based on imaginary movements,” in *2016 35th Chinese Control Conference (CCC)*, July 2016. [doi:10.1109/ChiCC.2016.7554127](https://ieeexplore.ieee.org/document/7554127)
 
+## 项目
+- 2023-2024年，参与智能制造异构多机器人物流系统路径规划算法项目（华为校企合作）
+- 2018-2023年，参与多模态智能移动助行器研发项目（国家重点研发计划）
+- 2016年，脑电控制无人机（南开大学百项工程），指导教师
+- 2014年-2016年，参与Robocup@Home机器人世界杯服务机器人组国际比赛
+- 2013年-2014年，参与高性能液压驱动四足机器人基础理论研究（国家自然科学基金重点基金）
+- 2011年-2013年，参与高性能液压驱动四足机器人样机研发（国家863计划）
+
 ## 学术与活动
 - *IEEE Transactions on Automation Science and Engineering*, *IEEE Robotics and Automation Letters*, *Robotics and Autonomous Systems*, *IEEE IoT Journal*, *Swarm and Evolutionary Computation*, *ICRA*等机器人、人工智能方向TOP期刊、会议审稿人
 - 《智能机器人技术辞典》和《智能机器人简明技术词典》编委会成员
@@ -45,16 +53,10 @@
 - 2026年11月，于中国水产学会主办的2026年中国水产学会青年学术年会作“基于形变估计的水下机器人网箱巡检覆盖路径规划”报告
 - 2026年10月，于中国水产学会主办的渔业装备专业委员会和渔业信息化专业委员会2026年学术年会作“基于形变估计的水下机器人网箱巡检覆盖路径规划”报告
 - 2026年4月，于中国渔船渔机渔具行业协会主办的船舶装备电动化智能化技术创新与行业应用交流研讨会作“智能运维船用清洗机器人现状与趋势”报告
-- 2023-2024年，参与智能制造异构多机器人物流系统路径规划算法项目（华为校企合作）
-- 2018-2023年，参与多模态智能移动助行器研发项目（国家重点研发计划）
 - 2022年，与诺亚医院物流机器人于人民日报作“任务导向的多机器人路径规划”直播
 - 2019年参加中欧博士生论坛并作“异构多机器人系统的耦合任务调度”报告
 - 2017年、2018年担任具身智能大师Rolf Pfeifer教授助教
 - 2016年参加日本樱花计划，于东京大学Hajime ASAMA教授实验室交流
-- 2016年，脑电控制无人机（南开大学百项工程），指导教师
-- 2014年-2016年，参与Robocup@Home机器人世界杯服务机器人组国际比赛
-- 2013年-2014年，参与高性能液压驱动四足机器人基础理论研究（国家自然科学基金重点基金）
-- 2011年-2013年，参与高性能液压驱动四足机器人样机研发（国家863计划）
 
 ## 荣誉奖项
 - 2016年南开大学“电路基础实验教学方法研究”实验教学奖二等奖
